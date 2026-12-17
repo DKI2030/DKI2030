@@ -7,9 +7,11 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Software+Development+Enthusiast;Building+and+Learning+Every+Day;Turning+Ideas+Into+Code" />
 </p>
 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=DKI2030&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,git,github,vscode,linux&perline=5&theme=dark" />
 </p>
+
 
 ---
 
