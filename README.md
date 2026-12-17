@@ -1,81 +1,86 @@
+<div align="center">
 
-<!-- HEADER -->
-<h1 align="center">Hi 👋, I'm Dikhsant Gajjar</h1>
-<h3 align="center">Software Developer | Technology Enthusiast</h3>
+# Hi, I'm Dikshant Gajjar 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Software+Development+Enthusiast;Building+and+Learning+Every+Day;Turning+Ideas+Into+Code" />
-</p>
+### Aspiring Software Developer | M.Sc. IT (AI & ML)
 
+I enjoy learning by building practical projects and turning ideas into useful digital experiences.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,git,github,vscode,linux&perline=5&theme=dark" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://dikshant-gajjar-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dikshant-gajjar-a1b583339/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DKI2030)
 
-
----
-
-## 👨‍💻 About Me
-
-- 👋 Hi, I'm **Dikhsant Gajjar**
-- 💻 Passionate about Software Development
-- 🚀 Interested in building useful and creative projects
-- 🌱 Always learning new technologies and programming skills
-- 🎯 Goal: Become a skilled Software Developer
-- 🤝 Open to collaboration and learning opportunities
+</div>
 
 ---
 
-## 🛠️ Technologies & Tools
+## About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,cpp,git,github,vscode,linux&theme=dark" />
-</p>
+- 🎓 Studying **M.Sc. IT (Artificial Intelligence & Machine Learning)**; completed **B.Com**.
+- 💻 Focused on developing my skills in **web and software development**.
+- 🌱 Currently learning **Java, Python, MySQL, Cybersecurity, and AI fundamentals**.
+- 🛠️ Interested in building useful applications, productivity tools, and technology-driven solutions.
+- 🤝 Open to beginner-friendly collaboration, project work, and learning opportunities.
+
+## Technologies & Tools
+
+**Web development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+**Programming & data — currently learning**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
+## Featured Projects
+
+### [Winter Arc — 90-Day Growth Tracker](https://github.com/DKI2030/winter-arc)
+
+A web application for organizing daily tasks, tracking personal growth across five pillars, and reviewing progress through weekly and 90-day analytics.
+
+- **Tech:** HTML, CSS, JavaScript, Supabase
+- **Live demo:** [Open Winter Arc](https://winter-arc-six-inky.vercel.app)
+
+### [DK Industry 2030 — Portfolio & Project Hub](https://github.com/DKI2030/DK-industry-2030)
+
+My public portfolio repository for presenting my background, skills, selected projects, and development journey.
+
+### EGOS — Early-Stage Product Concept
+
+Exploring the idea of an AI-powered growth and execution platform. Currently in the concept, research, and MVP-planning stage.
+
+## Current Learning Goals
+
+- Improve JavaScript and build stronger frontend projects.
+- Practise programming with Python and Java.
+- Learn SQL, database concepts, and application security.
+- Develop better problem-solving and software engineering habits.
+
+## GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DKI2030&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DKI2030&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+<div align="center">
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DKI2030&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DKI2030&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+**Learning continuously · Building consistently · Growing through every project**
 
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=DKI2030&theme=tokyonight&hide_border=true" />
-</p>
+⭐ Thanks for visiting my profile!
 
----
-
-## 🚀 Featured Projects
-
-### 💻 DK Industry 2030
-My project repository focused on building and exploring technology.
-
-🔗 [View Project](https://github.com/DKI2030/DK-industry-2030)
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/DKI2030">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 💡 Developer Quote
-
-<p align="center">
-  <i>"Great software is built one line of code at a time."</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer"/>
-</p>
+</div>
